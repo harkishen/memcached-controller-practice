@@ -30,9 +30,9 @@ type MemcachedSpec struct {
 	// The following markers will use OpenAPI v3 schema to validate the value
 	// More info: https://book.kubebuilder.io/reference/markers/crd-validation.html
 
-	// foo is an example field of Memcached. Edit memcached_types.go to remove/update
+	// size defines the number of Memcached instances. This is a test from Harkishen.
 	// +kubebuilder:validation:Minimum=1
-	// +kubebuilder:validation:maximum=3
+	// +kubebuilder:validation:Maximum=3
 	// +kubebuilder:validation:ExclusiveMaximum=false
 	// +optional
 	Size *int32 `json:"size,omitempty"`
