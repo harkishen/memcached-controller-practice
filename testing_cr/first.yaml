@@ -1,0 +1,11 @@
+apiVersion: cache.exmaple.com/v1alpha1
+kind: Memcached
+metadata:
+  name: memcached-sample
+  namespace: cr-testing
+  labels:
+    app.kubernetes.io/name: memcached-operator
+    app.kubernetes.io/managed-by: kustomize
+spec:
+  size: 3
+
