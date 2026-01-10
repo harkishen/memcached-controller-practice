@@ -6,6 +6,8 @@ cliVersion: 4.10.1
 domain: exmaple.com
 layout:
 - go.kubebuilder.io/v4
+plugins:
+  autoupdate.kubebuilder.io/v1-alpha: {}
 projectName: memcached-operator
 repo: github.com/Harkishen-Singh/memcached-operator
 resources:
